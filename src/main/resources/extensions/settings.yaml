@@ -1,0 +1,32 @@
+apiVersion: v1alpha1
+kind: Setting
+metadata:
+  name: plugin-atmosphere-changer-setting
+spec:
+  forms:
+    - group: plugin-atmosphere-changer-setting
+      label: 基础设置
+      formSchema:
+        - $formkit: checkbox
+          name: enabled
+          label: 开启功能
+          help: 是否启用节日氛围特效
+
+        - $formkit: select
+          name: effectType
+          label: 特效类型
+          value: snow
+          options:
+            - value: snow
+              label: 下雪特效
+            - value: lantern
+              label: 灯笼特效
+            - value: love
+              label: 七夕特效
+            - value: mid-autumn
+              label: 中秋特效
+            - value: halloween
+              label: 万圣节特效
+            - value: gray
+              label: 哀悼黑白
+          help: 选择你想要展示的页面效果

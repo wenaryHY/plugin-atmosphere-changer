@@ -1,0 +1,10 @@
+apiVersion: plugin.halo.run/v1alpha1
+kind: ExtensionDefinition
+metadata:
+  name: atmosphere-head-processor
+spec:
+  extensionPointName: template-head-processor
+  className: com.themenets.atmospherechanger.processor.atmosphereHeadProcessor
+  displayName: "Atmosphere 头部注入"
+  description: "在页面 head 注入节日特效资源"
+

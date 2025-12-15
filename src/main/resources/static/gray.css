@@ -1,0 +1,19 @@
+html::before {
+  /* 1. 创建一个伪元素覆盖全屏 */
+  content: "";
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+
+  /* 2. 核心：背景滤镜，让背后的内容变灰 */
+  backdrop-filter: grayscale(100%);
+  -webkit-backdrop-filter: grayscale(100%); /* 兼容 Safari */
+
+  /* 3. 层级设为最高，保证盖住所有内容 */
+  z-index: 999999;
+
+  /* 4. 让鼠标点击能穿透这层遮罩，否则网页无法点击 */
+  pointer-events: none;
+}

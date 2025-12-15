@@ -1,0 +1,24 @@
+# Refer https://docs.halo.run/developer-guide/plugin/basics/manifest
+
+apiVersion: plugin.halo.run/v1alpha1
+kind: Plugin
+metadata:
+  # The name defines how the plugin is invoked, A unique name
+  name: atmosphere-changer
+spec:
+  settingName: plugin-atmosphere-changer-setting
+  configMapName: plugin-atmosphere-changer-configmap
+  enabled: true
+  requires: ">=2.21.0"
+  author:
+    name: ThemeNets
+    website: https://github.com/ThemeNets
+  logo: logo.png
+  homepage: https://github.com/ThemeNets/atmosphere-changer#readme
+  repo: https://github.com/ThemeNets/atmosphere-changer
+  issues: https://github.com/ThemeNets/atmosphere-changer/issues
+  displayName: "节日氛围装饰器"
+  description: "给博客添加下雪、灯笼、黑白等节日特效"
+  license:
+    - name: "GPL-3.0"
+      url: "https://github.com/ThemeNets/atmosphere-changer/blob/main/LICENSE"
